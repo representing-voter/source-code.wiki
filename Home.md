@@ -2,7 +2,7 @@
 
 ## The goal of representing-voter is the creation and maintenance of open sourced software designed for the elected politician to vote by representing the majority of their constituent's choice.
 
-I imagine the creation of a new political party, name The Representing Party, with the sole platform being:
+I imagine the creation of a new political party, named The Representing Party, with the sole platform being:
 * I will vote the majority choice of my constituents.
 
 This idea stems directly from the Constitution of the United States (research to follow) being that the elected politician represents his voters and not any part of representing special interest, self, favors, under the table deals, etc.
